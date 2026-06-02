@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Header</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+<link rel="icon" href="fav.jpg" type="image/x-icon">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+    
+}
+body{
+    background-color: #eaeaea;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:60px;
+    background:#131921;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    color:white;
+    z-index:1000;
+}
+.logo img{
+    width:100px;
+    cursor:pointer;
+}
+.logo img:hover{
+    border:1px solid white;
+    border-radius:3px;
+    padding:0px;
+    margin:0px;
+}
+.location{
+    display:flex;
+    flex-direction:column;
+    font-size:14px;
+    cursor:pointer;
+}
+.location span{
+    font-weight:bold;
+}
+.search-box{
+    display:flex;
+    width: 700px;
+    margin:0 20px;
+    height:40px;
+
+}
+.search-box select{
+    width:60px;
+    border:none;
+    background:#dddcdc;
+    padding:5px;
+    border-radius:4px 0 0 4px;
+}
+.search-box input{
+    flex:1;
+    border:none;
+    padding:10px;
+    outline:none;
+}
+.search-box:hover {
+    border:3px solid hsl(34, 91%, 50%) ;
+    border-radius:7px;
+}
+.search-btn{
+    width:45px;
+    background:#febd69;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:0 4px 4px 0;
+    cursor:pointer;
+}
+.search-btn:hover{
+    background:#f7a73e;
+}
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+.nav-item{
+    font-size:12px;
+    cursor:pointer;
+}
+.nav-item span{
+    font-weight:bold;
+    font-size:14px;
+}
+.cart{
+    display:flex;
+    align-items:center;
+    font-weight:bold;
+    cursor:pointer;
+}
+.cart i{
+    font-size:20px;
+    margin-right:5px;
+}
+.nav-item:hover,
+.location:hover,
+.cart:hover{
+    border:1px solid white;
+    border-radius:3px;
+}
+.navbar2{
+    position:fixed;
+    top:60px;
+    width:100%;
+    background:#232f3e;
+    padding:10px 20px;
+    display:flex;
+    gap:20px;
+    font-size:14px;
+    color:white;
+    overflow-x:auto;
+    justify-content: space-between;
+}
+.navbar2 a{
+    text-decoration:none;
+    color:white;
+    white-space:nowrap;
+}
+.navbar2 a:hover{
+border:1px solid white;
+    border-radius:3px;
+    text-decoration:none;
+    color:white;
+}
+
+
+.code{
+    background-color: #131921;
+    color:white;
+    border: none;
+    width:60px;
+}
+.code:hover{
+    border:1px solid white;
+    border-radius:3px;
+}
+.language {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.flag {
+    width: 30px;
+    height: 20px;
+}
+
+
+.back{
+    height:600px;
+    background-image:url("https://images.unsplash.com/photo-1555041469-a586c61ea9bc");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    margin:20px;
+}
+
+
+
+.back h2{
+    color:white;
+    font-size:50px;
+    z-index:1000;
+    margin-bottom:20px;
+    
+}
+
+
+.card-container{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    padding:20px;
+    margin-top:-300px;
+}
+
+.card{
+    background-color:white;
+    width:23%;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.card-grid img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+}
+
+.card-grid p{
+    font-size:13px;
+    margin-top:5px;
+}
+
+.card a{
+    display:block;
+    margin-top:15px;
+    font-size:14px;
+    color:#007185;
+    text-decoration:none;
+}
+
+.card a:hover{
+    color:#465fea;
+    text-decoration:underline;
+}
+.container{
+    background-color:white;
+    width:97%;
+    padding:20px;
+    margin:20px auto;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+.container-flex{
+        display:flex;
+    gap:20px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding: 20px;
+}
+.container1-flex{
+        display:flex;
+    gap:60px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding: 20px;
+}
+a{
+    text-decoration:none;
+    font-size:14px;
+    color:#007185;
+    font-weight:10;
+}
+a:hover{
+    color:#465fea;
+    text-decoration:underline;
+}
+
+.card2-container {
+display: flex;
+gap: 20px;
+justify-content: center;
+}
+
+.card2 {
+background: #fff;
+width: 350px;
+padding: 20px;
+border-radius: 5px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card2 h2 {
+font-size: 22px;
+margin-bottom: 15px;
+}
+
+.main-img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+margin-bottom: 10px;
+}
+
+.main-img1 {
+width: 100%;
+height: 350px;
+object-fit: cover;
+margin-bottom: 10px;
+}
+.title {
+font-size: 14px;
+margin: 10px 0;
+color: #333;
+}
+
+.price {
+margin: 8px 0;
+}
+
+.current {
+font-size: 20px;
+font-weight: bold;
+color: #007185;
+}
+
+.mrp {
+font-size: 13px;
+text-decoration: line-through;
+color: #555;
+margin-left: 10px;
+}
+
+.small-images {
+display: flex;
+gap: 8px;
+margin: 10px 0;
+}
+
+.small-images img {
+width: 60px;
+height: 60px;
+border: 2px solid #ddd;
+border-radius: 6px;
+cursor: pointer;
+}
+
+.small-images img:hover {
+border-color: #007185;
+}
+
+.card a {
+display: inline-block;
+margin-top: 10px;
+font-size: 14px;
+color: #007185;
+text-decoration: none;
+}
+
+.card a:hover {
+text-decoration: underline;
+}
+
+.container3{
+    background-color:white;
+    width:97%;
+    margin:20px auto;
+    padding:20px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+.video-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.video-header h2{
+    font-size:22px;
+}
+
+.video-header a{
+    font-size:14px;
+    color:#007185;
+    text-decoration:none;
+}
+
+.video-header a:hover{
+    text-decoration:underline;
+}
+.live-container{
+    display:flex;
+    gap:20px;
+}
+.video-box{
+    flex:1;
+}
+
+.video-box iframe{
+    width:100%;
+    height:300px;
+    border-radius:10px;
+    z-index:1000;
+}
+.product-slider{
+    flex:1;
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding-bottom:10px;
+}
+
+.product-card{
+    min-width:180px;
+    background:#fff;
+    padding:10px;
+    border:#e5e2e2 solid 2px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    
+    border:rgb(240, 151, 8) solid 2px;
+}
+
+.product-card img{
+    width:100%;
+    height:150px;
+    object-fit:contain;
+}
+
+.product-card p{
+    font-size:14px;
+    margin:8px 0;
+}
+
+.price{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+.new{
+    font-weight:bold;
+    font-size:16px;
+}
+
+.old{
+    text-decoration:line-through;
+    color:gray;
+    font-size:14px;
+}
+@media(max-width:900px){
+    .live-container{
+        flex-direction:column;
+    }
+}
+.bg-1{
+    background-color: white;
+    height:160px;
+    width:100%;
+    padding-top: 40px;
+    text-align: center;
+}
+.btn{
+margin-top: 20px;
+    width: 190px;
+    height: 30px;
+    background-color: rgb(249, 202, 60);
+    border-radius:45px;
+}
+.btn:hover{
+    background-color: rgb(252, 252, 50);
+}
+.back-top{
+    background:#37475a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+    cursor:pointer;
+    margin-top:40px;
+}
+
+.back-top:hover{
+    background:#485769;
+}
+
+.footer-main{
+    background:#232f3e;
+    color:white;
+    padding:40px 0;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:40px;
+}
+
+
+.footer-box h3{
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.footer-box a{
+    display:block;
+    color:#dddddd;
+    text-decoration:none;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.footer-box a:hover{
+    text-decoration:underline;
+}
+
+.footer-lang{
+    border-top:1px solid #3a4553;
+    padding:30px 0;
+    text-align:center;
+    background:#232f3e;
+}
+
+.footer-lang img{
+    width:90px;
+    margin-bottom:15px;
+}
+
+.lang-btn{
+    border:1px solid #848688;
+    background:transparent;
+    color:white;
+    padding:7px 15px;
+    margin:5px;
+    cursor:pointer;
+    border-radius:3px;
+}
+
+
+.footer-services{
+    background:#131a22;
+    color:white;
+    padding:40px 0;
+}
+
+.services-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:30px;
+}
+
+.service-box h4{
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.service-box p{
+    font-size:12px;
+    color:#999999;
+}
+.copy{
+    text-align: center;
+    padding-top:90px;
+}
+@media (max-width: 1024px) {
+
+    .search-box {
+        width: 100%;
+    }
+
+    .card {
+        width: 48%;
+    }
+
+    .card2-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .back h2 {
+        font-size: 36px;
+    }
+}
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 130px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+
+    .search-box {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .nav-right {
+        display:flex;
+    }
+
+    .location {
+        display:flex;
+    }
+
+    .language {
+        display:flex;
+    }
+
+    .navbar2 {
+        font-size: 12px;
+        padding: 20px;
+    }
+
+    .back {
+        height: 400px;
+    }
+
+    .back h2 {
+        font-size: 26px;
+    }
+
+    .card-container {
+        margin-top: -150px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container-flex,
+    .container1-flex {
+        gap: 15px;
+    }
+
+    .live-container {
+        flex-direction: column;
+    }
+
+    .video-box iframe {
+        height: 220px;
+    }
+
+    .product-slider {
+        padding-bottom: 5px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .copy {
+        padding-top: 40px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .logo img {
+        width: 80px;
+    }
+
+    .back {
+        height: 300px;
+        margin: 10px;
+    }
+
+    .back h2 {
+        font-size: 20px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card2 {
+        width: 100%;
+    }
+
+    .main-img {
+        height: 160px;
+    }
+
+    .main-img1 {
+        height: 250px;
+    }
+
+    .product-card {
+        min-width: 140px;
+    }
+
+    .btn {
+        width: 150px;
+    }
+}
+
+
+
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+    <div class="logo">
+        <img src="amazoneimg.png" alt="Amazon Logo">
+    </div>
+    <div class="location">
+        <small>Delivering to Chandigarh 160102</small>
+        <span><i class="fa-solid fa-location-dot"></i> Update location</span>
+    </div>
+    <div class="search-box">
+        <select>
+            <option>All</option>
+            <option>Fashion</option>
+            <option>Books</option>
+            <option>Beauty</option>
+            <option>Electronics</option>
+        </select>
+        <input type="text" placeholder="Search Amazon.in">
+        <div class="search-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </div>
+    <div class="language">
+    <img src="india-flag-a4.jpg" alt="India Flag" class="flag">
+    <select class="code">
+<option>Eng</option>
+<option>Hindi</option>
+<option>Tamil</option>
+<option>British English</option>
+    </select>
+    <div class="nav-right">
+        <div class="nav-item">
+            Hello, Sign in<br>
+            <span>Account & Lists</span>
+        </div>
+
+        <div class="nav-item">
+            Returns<br>
+            <span>& Orders</span>
+        </div>
+
+        <div class="cart">
+            <i class="fa-solid fa-cart-arrow-down"></i>
+            Cart
+        </div>
+    </div>
+</nav>
+<nav class="navbar2">
+    <a href="#">All</a>
+    <a href="#">Fresh</a>
+    <a href="#">MX Player</a>
+    <a href="#">Sell</a>
+    <a href="#">Best Sellers</a>
+    <a href="#">Today's Deals</a>
+    <a href="#">Mobiles</a>
+    <a href="#">Customer Service</a>
+    <a href="#">New Releases</a>
+    <a href="#">Fashion</a>
+    <a href="#">Prime</a>
+    <a href="#">Electronics</a>
+    <a href="#">Home & Kitchen</a>
+    <a href="#">Computers</a>
+    <a href="#">Bookes</a>
+    <a href="#">Gift Cards</a>
+</nav>
+</header>
+<div class="back">
+    <div ><h2>HURRY UP! 50% off on Home decor items.... </h2></div>
+    
+</div>
+<div class="card-container">
+    <div class="card">
+        <h2>Revamp your home in style</h2>
+        <div class="card-grid">
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg">
+                <p>Cushion covers</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg">
+                <p>Figurines</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg">
+                <p>Home storage</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg">
+                <p>Lighting</p>
+            </div>
+        </div>
+        &emsp;
+        <a href="#">Explore all</a>
+    </div>
+    <div class="card">
+        <h2>Bulk order discounts|Up to 80% GST savings</h2>
+        <div class="card-grid">
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/Laptops_186_116_10._SY116_CB777673831_.jpg">
+                <p>Laptops</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/KitchenAppliances_186_116_10._SY116_CB777673831_.jpg">
+                <p>Air fryer</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/nov/bau/ain/gw/OfficeChairs_186_116_10._SY116_CB777673831_.jpg">
+                <p>Office chair</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img25/dec/bau/ain/gw/ABdelivery_186_116._SY116_CB776314701_.jpg">
+                <p>Amazon Business</p>
+            </div>
+        </div>
+        <a href="#">Create a free account</a>
+    </div>
+    <div class="card">
+        <h2>Appliances for your home|Up to 55% off</h2>
+        <div class="card-grid">
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg">
+                <p>Air conditioners</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg">
+                <p>Refrigerators</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg">
+                <p>Microwaves</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/186x116---wm._SY116_CB667322346_.jpg">
+                <p>Washing machines</p>
+            </div>
+        </div>
+        <a href="#">See more</a>
+    </div>
+    <div class="card">
+        <h2>Starting ₹49 |Deal on home essentials</h2>
+        <div class="card-grid">
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Wipes_low_res_V1._SY116_CB549138744_.jpg">
+                <p>Cleaning supplies</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Shower_heads_low_res_V1._SY116_CB549138744_.jpg">
+                <p>Bathroom accessories</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Tools_low_res_V1._SY116_CB549138744_.jpg">
+                <p>Home tools</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Wallpapers_low_res_V1._SY116_CB549138744_.jpg">
+                <p>Wallpapers</p>
+            </div>
+        </div>
+        <a href="#">Explore all</a>
+    </div>
+    <div class="container">
+        <h3>Starting ₹70,348 | From daily commutes to weekend thrills<a href="#"> see all offers</a></h3>
+        <div class="container-flex">
+        <div ><img src="https://m.media-amazon.com/images/I/71QW6R1nZpL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71+CsirvJ2L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71n2GOWccWL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/41cPVqv6fML._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71RfLrAqGgL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71GvHvqqFKL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71hbadRlx-L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51UAsPAhpFL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/615tp46ZxWL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71sWj2oOFnL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71eVxoBbUsL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71JVMUr1k5L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/81Bdg2E1LFL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/711g1waxWpL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71dIZrsz2LL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/617VVyhYS9L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71Q8ikL13hL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51Dh4tQ8jiL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61agMR857NL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71nDkywMc2L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/716pIiauYfL._AC_SY200_.jpg" alt=""></div>
+    </div>
+</div>
+<div class="container">
+        <h3>Up to 60% off | Cookware, kitchen tool & more | Amazon Launchpad<a href="#"> see all</a></h3>
+        <div class="container-flex">
+        <div ><img src="https://m.media-amazon.com/images/I/51WLLO95EmL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/619sSmzbUjL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/513QTB9p4hL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61-l-DKrlsL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71aHbP5M2HL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51WmCssta3L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/41ggFXk-slL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/512wpyNp2qL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/5147plm+Q0L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51BERzTThLL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/615-8A+JnRL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61cz5DcxmxL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/81A+DM0nS-L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51zanHhW9pL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51sTasV5+cL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/513bEiC74lL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61VtxIS36CL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51WkwwaN8TL._AC_SY200_.jpg" alt=""></div>
+    </div>
+</div>
+<div class="card2-container">
+
+<div class="card">
+    <h2>Up to 60% off | Trending products </h2>
+    <img src="https://m.media-amazon.com/images/I/61JeMF3xF-L._AC_SY195_.jpg" class="main-img1">
+    <a href="#">See all offers</a>
+</div>
+<div class="card">
+    <h2>Keep shopping for</h2>
+    <img src="https://m.media-amazon.com/images/I/61v-5TQe+VL._AC_SY175_.jpg" class="main-img">
+
+    <p class="title">
+    Quace 12 Diyas Window Curtain Lights with 8 Flashing Modes Decoration
+    </p>
+    <div class="price">
+    <span class="current">₹450</span>
+    <span class="mrp">M.R.P: ₹1,000.00</span>
+    </div>
+    <div class="small-images">
+    <img src="https://m.media-amazon.com/images/I/61v-5TQe+VL._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/811f9NikrzL._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/61NpaZLiaiL._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/61BOn8YXxZL._AC_SY55_.jpg">
+    </div>
+    <a href="#">See more</a>
+</div>
+<div class="card">
+    <h2>Pick up where you left off</h2>
+    <img src="https://m.media-amazon.com/images/I/61N+zsvdAHL._AC_SY175_.jpg" class="main-img">
+    <p class="title">
+    VAYA TYFFYN Lunch Box for Office for Men with Stainless Steel Containers
+    </p>
+    <div class="price">
+    <span class="current">₹2,511</span>
+    <span class="mrp">M.R.P: ₹2,790.00</span>
+    </div>
+    <div class="small-images">
+    <img src="https://m.media-amazon.com/images/I/61N+zsvdAHL._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/61UZ8VOlOrL._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/614bPetKI-L._AC_SY55_.jpg">
+    <img src="https://m.media-amazon.com/images/I/51sTasV5+cL._AC_SY55_.jpg">
+    </div>
+    <a href="#">See more</a>
+</div>
+<div class="card">
+    <h2>Up to 50% off | International brands</h2>
+    <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img19/OOC/Gateway/2025/WK_1/2026/PC_CC_379X304._SY304_CB788260163_.jpg" class="main-img1">
+    <a href="#">See all offers</a>
+</div>
+
+</div>
+<div class="container">
+        <h3>Min. 50% off | Unique home finds | Amazon Brands & more<a href="#"> see all</a></h3>
+        <div class="container-flex">
+        <div ><img src="https://m.media-amazon.com/images/I/61vihvwHdBL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61GfiZngyIL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61Qm+VXoCwL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51Wjei45NzL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61sEyMFJ1qL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51grqgqlvpL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51zEqsqVN-L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/51wVmYlIb6L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71DAtqHZoyL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71PPEO-O0kL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61CDlwqNwuL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61ZKmE+hC1L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/41Wt1ZrLKtL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71BtTbZBo1L._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71Il+hAxVWL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61BOn8YXxZL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/61Kh6KhcYGL._AC_SY200_.jpg" alt=""></div>
+        <div ><img src="https://m.media-amazon.com/images/I/71UtpOok9HL._AC_SY200_.jpg" alt=""></div>
+    </div>
+</div>
+<div class="container">
+    <h3>Best Sellers in Clothing & Accessories</h3>
+        <div class="container1-flex">
+<div><img src="https://m.media-amazon.com/images/I/71I53evweVL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/81biKixsaDL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/71DCFWHFolL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/71eUwDk8z+L._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/713n+TxyfCL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/81MfjxIbRsL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/716gXBFZjjL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/51T42aZXalL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/61PHOMhPdCL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/7104U--xbHL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/81XgZbmqFOL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/61Qrj5J9F-L._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/61dFcpPdJkL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/51xOEh5DKYL._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/61LuLR7IR5L._AC_SY200_.jpg"></div>
+            <div><img src="https://m.media-amazon.com/images/I/619xMvtqClL._AC_SY200_.jpg"></div>
+            </div>
+            </div>
+    <div class="container3">
+
+    <div class="video-header">
+        <h2>Amazon LIVE - Watch, Chat & Shop LIVE</h2>
+        <a href="#">See more from Amazon Live</a>
+    </div>
+
+    <div class="live-container">
+
+        <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/1nyCgr8qRVY?autoplay=1&mute=1&loop=1&playlist=1nyCgr8qRVY"
+allow="autoplay; encrypted-media"
+allowfullscreen>
+</iframe>
+
+        </div>
+
+        <div class="product-slider">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+                <p>MARS Illuminati Base Dewy Primer</p>
+                <div class="price">
+                    <span class="new">₹588</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc">
+                <p>Maybelline Lash Sensational Mascara</p>
+                <div class="price">
+                    <span class="new">₹479</span>
+                    <span class="old">₹799</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd">
+                <p>SUGAR Setting Mist</p>
+                <div class="price">
+                    <span class="new">₹614</span>
+                    <span class="old">₹699</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61mZBjRkSCL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>
+Featured now
+FIORRA Women's Cotton Straight Kurta Set</p>
+                <div class="price">
+                    <span class="new">₹600</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/71MAtLUVzzL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Women Pure Cotton Kurti, Handmade Indian Dress for Ladies</p>
+                <div class="price">
+                    <span class="new">₹1000</span>
+                    <span class="old">₹799</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/514HuSEXJCL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>FIORRA Women's White Cotton Solid Palazzo with Lace</p>
+                <div class="price">
+                    <span class="new">₹614</span>
+                    <span class="old">₹890</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61tSUduh+fL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>GoSriKi Women's Rayon Blend Anarkali Thread Work Kurta with Pant & Dupatta</p>
+                <div class="price">
+                    <span class="new">₹700</span>
+                    <span class="old">₹1150</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/41bwE7A81tL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Women's Floral Print Anarkali Kurta Set with Dupatta, Cotton Blend, Three Quarter Sleeve, Navy Blue</p>
+                <div class="price">
+                    <span class="new">₹479</span>
+                    <span class="old">₹799</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/51mfFKF5WYL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>MEERA FAB Women's Cotton Blend Anarkali Printed Kurta with Palazzo & Dupatta</p>
+                <div class="price">
+                    <span class="new">₹614</span>
+                    <span class="old">₹699</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61GDmQDB82L._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>LookMark Women Cotton Blend Kurta and Pant - Suitable For Every Indian Occasion</p>
+                <div class="price">
+                    <span class="new">₹588</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/71LwLLtNxKL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Janasya Baby Pink Pure Cotton Kurta & Pant Set for Women Floral Print Ethnic Wear</p>
+                <div class="price">
+                    <span class="new">₹999</span>
+                    <span class="old">₹1220</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/51iUyfWXx7L._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>FIORRA Women Baggy Fit Cotton Solid Palazzo</p>
+                <div class="price">
+                    <span class="new">₹614</span>
+                    <span class="old">₹699</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61qNOOTLwQL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Joker & Witch Nebula Stainless Steel Band Analog Watch for Women</p>
+                <div class="price">
+                    <span class="new">₹588</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61EiyOH0u4L._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Joker & Witch Analog Black Dial Women's Watch - AMWW226</p>
+                <div class="price">
+                    <span class="new">₹300</span>
+                    <span class="old">₹799</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61RC2yEBMkL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Joker & Witch Hope Analogue Watch for Women</p>
+                <div class="price">
+                    <span class="new">₹500</span>
+                    <span class="old">₹700</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61nSSOtnuHL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Joker & Witch Faux Leather Minimal Transparent Dial Pu Analogue Watch For Women</p>
+                <div class="price">
+                    <span class="new">₹450</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61AM9NwjeCL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Cetaphil Moisturising Lotion 118 ml for Dry to Normal & Sensitive Skin </p>
+                <div class="price">
+                    <span class="new">₹479</span>
+                    <span class="old">₹799</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/619l4mR6pcL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Dot & Key Heal, Soothe & Protect Cica Skin Care Combo (Sunscreen 50gm, SPF 50 & Night Gel 60ml)</p>
+                <div class="price">
+                    <span class="new">₹614</span>
+                    <span class="old">₹699</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/41LxMHwKPcL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>RENEE Bollywood Filter Face Primer 15gm and RENEE Princess Snowball Lip Balm 3gm for Pre-teen Girls</p>
+                <div class="price">
+                    <span class="new">₹588</span>
+                    <span class="old">₹658</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/5121xQGOoQL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>MARS SPF50+ Flawless Base Duo (03-Fair Skin Foundation) + (03-Dreamy Beige-Dusky Skin Concealer)</p>
+                <div class="price">
+                    <span class="new">₹970</span>
+                    <span class="old">₹1000</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61cJTQLZIHL._SX240_QL100_AC_SCLZZZZZZZ_.jpg">
+                <p>Maybelline New York Instant Age Rewind Eraser Stick Dark Circles Treatment Multi-Use Concealer</p>
+                <div class="price">
+                    <span class="new">₹555</span>
+                    <span class="old">₹699</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div class="bg-1">
+<h2 > See personalized recommendations</h2>
+<button class="btn">Sign in </button><br>
+    <br>
+<p> New customer?<a href="#"> Start here</a></p>
+</div>
+<footer>
+    <div class="back-top">
+    Back to top
+</div>
+
+
+
+<footer class="footer-main">
+
+<div class="footer-container">
+
+    <div class="footer-box">
+        <h3>Get to Know Us</h3>
+        <a href="#">About Amazon</a>
+        <a href="#">Careers</a>
+        <a href="#">Press Releases</a>
+        <a href="#">Amazon Science</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Connect with Us</h3>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Make Money with Us</h3>
+        <a href="#">Sell on Amazon</a>
+        <a href="#">Sell under Amazon Accelerator</a>
+        <a href="#">Protect and Build Your Brand</a>
+        <a href="#">Amazon Global Selling</a>
+        <a href="#">Supply to Amazon</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Fulfillment by Amazon</a>
+        <a href="#">Advertise Your Products</a>
+        <a href="#">Amazon Pay on Merchants</a>
+    </div>
+
+    <div class="footer-box">
+        <h3>Let Us Help You</h3>
+        <a href="#">Your Account</a>
+        <a href="#">Returns Centre</a>
+        <a href="#">Recalls and Product Safety Alerts</a>
+        <a href="#">100% Purchase Protection</a>
+        <a href="#">Amazon App Download</a>
+        <a href="#">Help</a>
+    </div>
+
+</div>
+
+</footer>
+
+
+<div class="footer-lang">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+
+    <br>
+
+    <button class="lang-btn"> English</button>
+    <button class="lang-btn">🇮🇳 India</button>
+
+</div>
+
+
+
+<div class="footer-services">
+
+<div class="services-container">
+
+    <div class="service-box">
+        <h5>AbeBooks</h5>
+        <p>Books, art & collectibles</p>
+    </div>
+
+    <div class="service-box">
+        <h4>Amazon Web Services</h4>
+        <p>Scalable Cloud Computing Services</p>
+    </div>
+
+    <div class="service-box">
+        <h5>Audible</h5>
+        <p>Download Audio Books</p>
+    </div>
+
+    <div class="service-box">
+        <h5>IMDb</h5>
+        <p>Movies, TV & Celebrities</p>
+    </div>
+
+    <div class="service-box">
+        <h5>Shopbop</h5>
+        <p>Designer Fashion Brands</p>
+    </div>
+
+    <div class="service-box">
+        <h5>Amazon Business</h5>
+        <p>Everything For Your Business</p>
+    </div>
+
+    <div class="service-box">
+        <h5>Prime Music</h5>
+        <p>100 million songs, ad-free</p>
+    </div>
+
+    <div class="service-box">
+        <h5>Podcast</h5>
+        <p>Over 15 million podcasts</p>
+    </div>
+
+</div>
+<div class="copy">
+    <h6>Conditions of Use & Sale
+Privacy Notice
+Interest-Based Ads
+© 1996-2026, Amazon.com, Inc. or its affiliates</h6>
+</div>
+</div>
+</footer>
+</body>
+</html>
